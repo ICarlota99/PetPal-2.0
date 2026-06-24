@@ -1,0 +1,6 @@
+[submodule "PetPal-backend-ms"]
+	path = PetPal-backend-ms
+	url = https://github.com/ICarlota99/PetPal-backend-ms.git
+[submodule "PetPal-frontend"]
+	path = PetPal-frontend
+	url = https://github.com/ICarlota99/PetPal-frontend.git
